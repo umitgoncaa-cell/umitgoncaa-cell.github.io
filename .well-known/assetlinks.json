@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.umitgonca.holdingsimulasyonu",
       "sha256_cert_fingerprints": [
+        "4C:5E:9B:74:2A:E7:6E:A4:8B:F8:8E:A9:06:2A:3F:6D:F3:2A:7F:BA:D3:30:82:86:C4:9F:76:E4:5A:AD:2D:03",
         "C4:01:E8:4C:97:81:6C:72:2F:8F:BE:45:1E:6F:AC:39:55:F5:0E:8F:85:1A:BB:D2:84:7C:65:38:17:B4:54:92"
       ]
     }
