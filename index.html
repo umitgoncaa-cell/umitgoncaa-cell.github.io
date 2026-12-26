@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holding Arenası: İnşaat Oyunu | Türkçe inşaat ve holding oyunu</title>
+<meta name="description" content="Holding Arenası, Türkiye’nin 81 ilinde geçen ücretsiz bir inşaat ve holding oyunu. Arsa al, bina yap, sat ya da kiraya ver, kamu ihalelerine gir ve şahıs firmanı büyük bir holdinge dönüştür.">
+<link rel="canonical" href="https://umitgoncaa-cell.github.io/">
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#c3dbf0">
+<meta property="og:title" content="Holding Arenası: İnşaat Oyunu">
+<meta property="og:description" content="Arsa al, bina yap, holdingini büyüt. Türkiye’nin 81 ilinde geçen ücretsiz inşaat oyunu.">
+<meta property="og:image" content="https://umitgoncaa-cell.github.io/tanitim/fuar.webp">
+<meta property="og:type" content="website">
+<style>
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-500.woff) format("woff");font-display:swap}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-700.woff) format("woff");font-display:swap}
+@font-face{font-family:Sora;font-weight:800;src:url(fonts/sora-800-ext.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02FF,U+20A0-20CF}
+@font-face{font-family:Sora;font-weight:800;src:url(fonts/sora-800.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+:root{--gok:#c3dbf0;--gok2:#e9f2fa;--petrol:#12343f;--govde:#33525c;--altin:#f2b632;--beton:#d3dde2;--beyaz:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:500 17px/1.6 Inter,system-ui,sans-serif;color:var(--govde);background:var(--gok2)}
+a{color:#0f5a70}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--petrol);outline-offset:3px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:800;color:var(--petrol);line-height:1.15;margin:0;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+.ic{max-width:1080px;margin:0 auto;padding:0 20px}
+.ust{display:flex;align-items:center;gap:12px;padding:16px 20px;max-width:1080px;margin:0 auto;font-weight:700;color:var(--petrol)}
+.ust img{width:40px;height:40px;border-radius:10px}
+.ust a{margin-left:auto}
+.kapak{background:linear-gradient(var(--gok),var(--gok2))}
+.kapak .iki{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:end;padding-top:24px}
+.kapak h1{font-size:clamp(34px,5.4vw,56px)}
+.kapak p{font-size:19px;max-width:34em;margin:18px 0 26px}
+.kapak .metin{padding-bottom:44px}
+.kapak figure{margin:0}
+.kapak figure img{width:100%;border-radius:14px 14px 0 0}
+.tus{display:inline-block;background:var(--altin);color:#2b1f00;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:10px}
+.tus:hover{background:#ffc94f}
+.not{font-size:15px;margin:12px 0 0!important}
+section{padding:64px 0}
+section h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:14px}
+section>.ic>p{max-width:40em;margin:0 0 28px}
+.beyaz{background:var(--beyaz)}
+.adim{list-style:none;counter-reset:a;margin:0;padding:0;border-top:1px solid var(--beton)}
+.adim li{counter-increment:a;display:grid;grid-template-columns:56px 1fr;padding:22px 0;border-bottom:1px solid var(--beton)}
+.adim li::before{content:counter(a);font:800 28px/1.2 Sora;color:var(--petrol)}
+.adim h3{font-size:20px;margin-bottom:6px}
+.adim p{margin:0;max-width:42em}
+.kat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
+.kat figure{margin:0}
+.kat img{width:100%;border-radius:8px 8px 0 0}
+.kat figcaption{border-top:4px solid var(--petrol);padding-top:12px;font-size:16px}
+.kat b{display:block;color:var(--petrol)}
+.ekran{display:grid;gap:40px}
+.ekran figure{margin:0;display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}
+.ekran figure img{border-radius:10px;width:100%}
+.ekran h3{font-size:22px;margin-bottom:8px}
+.ekran p{margin:0}
+.ayar{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ayar h3{font-size:19px;margin-bottom:6px}
+.ayar p{margin:0}
+details{border-bottom:1px solid var(--beton);padding:16px 0}
+summary{cursor:pointer;font-weight:700;color:var(--petrol);font-size:18px}
+details p{margin:10px 0 0;max-width:42em}
+footer{background:var(--petrol);color:#cfe0e5;padding:44px 0;font-size:16px}
+footer a{color:#fff;margin-right:22px;display:inline-block;padding:6px 0}
+footer p{margin:16px 0 0}
+@media(max-width:760px){.kapak .iki{grid-template-columns:1fr;gap:0}.kapak .metin{padding-bottom:28px}.kat{grid-template-columns:1fr 1fr}.ekran figure{grid-template-columns:1fr;gap:14px}.ayar{grid-template-columns:1fr}section{padding:48px 0}.kapak p{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="kapak">
+  <div class="ust"><img src="app-icon.png" alt="" width="40" height="40">Holding Arenası<a href="Holding-oyunu/">Oyunu aç</a></div>
+  <div class="ic iki">
+    <div class="metin">
+      <h1>Küçük bir arsayla başla, şehrin siluetini sen kur</h1>
+      <p>Holding Arenası, Türkiye’nin 81 ilinde geçen Türkçe bir inşaat oyunu. Arsa alır, bina yapar, satar ya da kiraya verirsin. Şahıs firman adım adım büyük bir holdinge dönüşür.</p>
+      <a class="tus" href="Holding-oyunu/">Ücretsiz oyna</a>
+      <p class="not">Telefon ya da bilgisayar tarayıcısında açılır, kurulum gerekmez.</p>
+    </div>
+    <figure><img src="tanitim/fuar.webp" width="636" height="332" alt="Oyundaki Kongre ve fuar merkezi binası: dalgalı çatılı, cam cepheli büyük bir yapı"></figure>
+  </div>
+</header>
+<main>
+<section class="beyaz"><div class="ic">
+  <h2>Oyun nasıl ilerler?</h2>
+  <p>Her inşaat aynı yolu izler. Fark, hangi arsayı seçtiğin ve bitince ne yaptığındadır.</p>
+  <ol class="adim">
+    <li><div><h3>Arsanı seç</h3><p>Her arsanın ili, ilçesi, büyüklüğü ve imar türü farklıdır. Konut imarlı arsaya apartman, ticari arsaya plaza ya da AVM yapılır. Pahalı ilçede arsa daha çok para ister ama kirası da yüksektir.</p></div></li>
+    <li><div><h3>Binanı tasarla</h3><p>Kat sayısını ve yapı standardını belirlersin. Uygun fiyatlı yapı az parayla başlar, lüks yapı daha çok para bağlar. Maliyeti, süreyi ve beklenen kârı inşaata başlamadan görürsün.</p></div></li>
+    <li><div><h3>Şantiyeyi yönet</h3><p>İnşaat hafriyattan peyzaja kadar aşama aşama yükselir. Arada karar vermen gerekir: hava kötüyse beklemek mi, ek ekip çağırmak mı?</p></div></li>
+    <li><div><h3>Sat ya da kiraya ver</h3><p>Satış parayı hemen kasana getirir. Kiralık bina ise her gün gelir sağlar. Büyüyen holdingler genelde ikisini birlikte kullanır.</p></div></li>
+    <li><div><h3>Seviye atla</h3><p>Şahıs firmasından limited şirkete, oradan holdinge ve sanayi devliğine uzanan sekiz seviye var. Her seviye daha büyük arsa ve yeni işler açar.</p></div></li>
+  </ol>
+</div></section>
+<section><div class="ic">
+  <h2>Seviyen yükseldikçe binaların da büyür</h2>
+  <p>İlk seviyede apartman, villa, dükkân ve fabrika yaparsın. Site, otel, AVM, plaza ve rezidans sırayla açılır. Son dört seviyenin her birinde yeni bir dev yapı seni bekler.</p>
+  <div class="kat">
+    <figure><img loading="lazy" src="tanitim/karma.webp" width="636" height="332" alt="Karma yaşam merkezi binası"><figcaption><b>Karma yaşam merkezi</b>5. seviye</figcaption></figure>
+    <figure><img loading="lazy" src="tanitim/gokdelen.webp" width="636" height="332" alt="Burgulu cepheli gökdelen"><figcaption><b>Gökdelen</b>6. seviye</figcaption></figure>
+    <figure><img loading="lazy" src="tanitim/fuar.webp" width="636" height="332" alt="Kongre ve fuar merkezi"><figcaption><b>Kongre ve fuar merkezi</b>7. seviye</figcaption></figure>
+    <figure><img loading="lazy" src="tanitim/finans.webp" width="636" height="332" alt="Üç kuleli finans merkezi"><figcaption><b>Finans merkezi</b>8. seviye</figcaption></figure>
+  </div>
+</div></section>
+<section class="beyaz"><div class="ic">
+  <h2>Oyundan ekranlar</h2>
+  <div class="ekran">
+    <figure><img loading="lazy" src="tanitim/ana-ekran.webp" width="872" height="392" alt="Oyunun ana ekranı: kasa, holding performansı ve sıradaki iş"><figcaption><h3>Holdingin tek bakışta</h3><p>Kasan, günlük gelirin ve sırada yapman gereken iş aynı ekrandadır. Oyuna girince ilk nereye bakacağını düşünmezsin.</p></figcaption></figure>
+    <figure><img loading="lazy" src="tanitim/ihaleler.webp" width="872" height="392" alt="Kamu ihaleleri ekranı: hastane, yol ve okul ihaleleri"><figcaption><h3>Kamu ihaleleri</h3><p>Hastane, okul ve yol ihalelerinde rakip holdinglerle yarışırsın. Düşük teklif kazanma şansını artırır, yüksek teklif kârını. Kaybedersen teminatın geri gelir.</p></figcaption></figure>
+    <figure><img loading="lazy" src="tanitim/proje-tasarla.webp" width="872" height="392" alt="Proje tasarla ekranı: kat sayısı, yapı standardı ve toplam maliyet"><figcaption><h3>Hesabı baştan bilirsin</h3><p>Kat sayısını değiştirdikçe binanın görünümü, maliyeti ve kârı birlikte değişir. İnşaata başlamadan ne harcayacağını bilirsin.</p></figcaption></figure>
+  </div>
+</div></section>
+<section><div class="ic">
+  <h2>İnşaattan fazlası</h2>
+  <p>Holding büyüdükçe tek tek bina yapmak yetmez. Şirketini de kurman gerekir.</p>
+  <div class="ayar">
+    <div><h3>Ekip ve müdürler</h3><p>Mühendis inşaatı hızlandırır, mimar kaliteyi artırır. İl müdürleri sen yokken illerdeki işlerini yürütür.</p></div>
+    <div><h3>Fabrikalar ve markalar</h3><p>Beton, tuğla ve cam fabrikası kurar, kafe ya da spor salonu zinciri açarsın.</p></div>
+    <div><h3>Ortaklık ve sıralama</h3><p>Diğer oyuncularla ortaklık kurar, haftalık sıralamada yükselir, kendi holding amblemini tasarlarsın.</p></div>
+  </div>
+</div></section>
+<section class="beyaz"><div class="ic">
+  <h2>Yeni başlayanlar için ipuçları</h2>
+  <ul>
+    <li>Bütün paranı tek arsaya bağlama. Arsanın yanında inşaat bedelini de hesaba kat.</li>
+    <li>İlk günlerde küçük binaları satıp kasanı büyüt, sonra birkaç binayı kirada tut.</li>
+    <li>İhalede teklif vermeden önce kasanda inşaat maliyeti kadar para olup olmadığına bak.</li>
+    <li>Oyundan çıkmadan önce boş arsalarında inşaat başlat. Döndüğünde iş bitmiş olur.</li>
+    <li>Günlük ödülünü almayı unutma. Seviyen yükseldikçe ödül de büyür.</li>
+  </ul>
+  <h2 style="margin-top:44px">Sık sorulanlar</h2>
+  <details><summary>Oyun ücretsiz mi?</summary><p>Evet. Oyunun tamamı ücretsiz oynanır. İstersen elmas ve VIP satın alabilirsin, bunlar zorunlu değildir.</p></details>
+  <details><summary>Gerçek para kazanılıyor mu?</summary><p>Hayır. Oyundaki para, arsa, bina ve borsa tamamen kurgudur. Gerçek parayla karşılığı yoktur.</p></details>
+  <details><summary>Hangi cihazlarda çalışır?</summary><p>Güncel tarayıcısı olan Android telefonlarda, iPhone’da ve bilgisayarda çalışır. Telefonda yatay tutarak oynanır.</p></details>
+  <details><summary>Hesabımı silebilir miyim?</summary><p>Evet. <a href="Holding-oyunu/hesap-silme.html">Hesap silme</a> sayfasında adımlar yazar.</p></details>
+</div></section>
+</main>
+<footer><div class="ic">
+  <nav aria-label="Alt bağlantılar"><a href="Holding-oyunu/">Oyunu aç</a><a href="Holding-oyunu/kurallar.html">Topluluk kuralları</a><a href="Holding-oyunu/gizlilik.html">Gizlilik politikası</a><a href="Holding-oyunu/hesap-silme.html">Hesap silme</a></nav>
+  <p>Holding Arenası, bağımsız geliştirici Ümit Gonca’nın oyunudur. ÜMİTAPP, 2026</p>
+</div></footer>
+</body>
+</html>
