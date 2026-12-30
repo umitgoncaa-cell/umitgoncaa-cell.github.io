@@ -1,0 +1,36 @@
+@font-face{font-family:Inter;font-weight:500;src:url(../fonts/inter-500.woff) format("woff");font-display:swap}
+@font-face{font-family:Inter;font-weight:700;src:url(../fonts/inter-700.woff) format("woff");font-display:swap}
+@font-face{font-family:Sora;font-weight:800;src:url(../fonts/sora-800-ext.woff2) format("woff2");font-display:swap;unicode-range:U+0100-0130,U+0132-02FF,U+20A0-20CF}
+@font-face{font-family:Sora;font-weight:800;src:url(../fonts/sora-800.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+:root{--petrol:#0e2a33;--petrol2:#143843;--cizgi:#4f7f8c;--altin:#f2b632;--kagit:#e8eff1;--murekkep:#12343f;--govde:#2f4d57;--acik:#c9dbe0}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:500 17px/1.65 Inter,system-ui,sans-serif;color:var(--govde);background:var(--kagit)}
+a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #b57f08;outline-offset:3px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:800;line-height:1.2;margin:0;text-wrap:balance;color:var(--murekkep)}
+p{margin:0;text-wrap:pretty}img{display:block;max-width:100%;height:auto}
+.ic{max-width:1160px;margin:0 auto;padding:0 24px}
+.atla{position:absolute;left:-999px}.atla:focus{left:12px;top:12px;z-index:9;background:#fff;color:#000;padding:10px 14px}
+.bas{background:var(--petrol);color:var(--acik)}
+.ust{display:flex;align-items:center;gap:12px;padding-top:18px;padding-bottom:18px;font-weight:700;color:#fff}
+.ust>a{display:flex;align-items:center;gap:12px;text-decoration:none}.ust img{width:40px;height:40px;border-radius:9px}
+.ust nav{margin-left:auto;display:flex;gap:26px;font-weight:500;font-size:16px}.ust nav a{text-decoration:none;padding:10px 0}.ust nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.bas h1{color:#fff;font-size:clamp(30px,4.2vw,48px);max-width:18em}
+.bas .metin{padding-top:34px;padding-bottom:52px}.yolu{font-size:15px;margin-bottom:16px}.yolu a{display:inline-block;padding:6px 0}
+.bas .giris{font-size:19px;max-width:38em;margin-top:18px}.tarih{font-size:15px;margin-top:16px}
+.govde{display:grid;grid-template-columns:minmax(0,43em) minmax(0,1fr);gap:64px;padding-top:52px;padding-bottom:64px;align-items:start}
+article h2{font-size:clamp(22px,2.6vw,28px);margin:44px 0 12px}article>h2:first-child{margin-top:0}
+article p+p{margin-top:16px}article ul,article ol{margin:16px 0 0;padding-left:24px}article li{margin-bottom:10px;padding-left:4px}article li::marker{font-weight:700;color:var(--murekkep)}
+article b{color:var(--murekkep)}figure{margin:28px 0 0}figure img{width:100%;border-radius:10px;border:1px solid var(--cizgi)}figcaption{font-size:15px;line-height:1.5;margin-top:10px}
+.tablo{overflow-x:auto;margin-top:20px}.tablo+p,ul+p,ol+p{margin-top:20px}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid #aec3ca}thead th{color:var(--murekkep);border-bottom:2px solid var(--murekkep)}tbody th{font-weight:700;color:var(--murekkep)}
+.not{font-size:15px;margin-top:20px}article .not+p{margin-top:16px}
+details{border-bottom:1px solid #aec3ca}summary{cursor:pointer;font-weight:700;color:var(--murekkep);padding:14px 0}details p{padding:0 0 18px}
+aside{position:sticky;top:24px}aside h2{font-size:18px;margin-bottom:10px}aside ul{list-style:none;margin:0;padding:0}aside li{border-bottom:1px solid #aec3ca}aside li a{display:block;padding:11px 0;text-decoration:none}aside li a:hover{text-decoration:underline;text-underline-offset:4px}aside [aria-current]{font-weight:700;color:var(--murekkep)}
+.tus{display:inline-block;background:var(--altin);color:#2b1f00;font-weight:700;font-size:18px;text-decoration:none;padding:14px 30px;border-radius:6px}.tus:hover{background:#ffcb57}
+.sira{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;margin-top:48px}.sira a:not(.tus){padding:12px 0;font-weight:700;color:var(--murekkep)}
+.liste{list-style:none;margin:0;padding:52px 0 64px;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.liste li{border-bottom:1px solid #aec3ca;padding:24px 0}.liste h2{font-size:22px;margin-bottom:8px}.liste h2 a{text-decoration:none}.liste h2 a:hover{text-decoration:underline;text-underline-offset:5px}
+footer{background:#0a2028;color:var(--acik);padding:40px 0 48px;font-size:16px}footer nav{display:flex;flex-wrap:wrap;gap:4px 28px}footer nav a{padding:8px 0;color:#fff}footer p{margin-top:18px}
+@media(max-width:900px){.govde{grid-template-columns:minmax(0,1fr);gap:48px;padding-top:36px}aside{position:static}.liste{grid-template-columns:1fr;padding-top:20px}}
+@media(max-width:820px){.ic{padding-left:20px;padding-right:20px}.ust nav{gap:18px}.ust nav a:first-child{display:none}.bas .metin{padding-top:18px;padding-bottom:36px}.bas .giris{font-size:17px}.sira{flex-direction:column;align-items:stretch;gap:8px}.sira .tus{text-align:center}}
+@media(max-width:560px){.kart thead{position:absolute;left:-999px}.kart tr{display:block;padding:12px 0;border-bottom:1px solid #aec3ca}.kart tbody th,.kart td{display:block;border:0;padding:2px 0}.kart td::before{content:attr(data-b) ": ";font-weight:700;color:var(--murekkep)}}
